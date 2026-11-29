@@ -1,0 +1,22 @@
+/* USA 251 global identity and navigation · V14 */
+:root{--usa-cream:#f5f0e4;--usa-navy:#273d57;--usa-red:#9a4540;--usa-gold:#c8ac7d}
+html{scroll-padding-top:88px}
+body{margin:0}
+.usa-global{position:relative;z-index:100;background:#fffcf6;border-bottom:1px solid #d9cfc0;font-family:Arial,Helvetica,sans-serif;color:#273d57}
+.usa-global-inner{max-width:1290px;padding:12px 22px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+.usa-global-brand{font-size:23px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;white-space:nowrap;text-decoration:none!important;color:#273d57!important}
+.usa-global-brand span{color:#9a4540}
+.usa-global-brand small{display:block;font-size:9px;letter-spacing:1.6px;font-weight:700;color:#795f53;margin-top:3px}
+.usa-global-links{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap}
+.usa-global-links a{font-size:12px;letter-spacing:.5px;font-weight:700;text-decoration:none;color:#273d57!important;padding:8px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.usa-global-links a:hover,.usa-global-links a:focus-visible,.usa-global-links a[aria-current="page"]{border-color:#9a4540;color:#9a4540!important}
+.usa-global-links a:focus-visible,.usa-global-brand:focus-visible{outline:3px solid #9a4540;outline-offset:4px}
+.usa-global .usa-global-more{font-size:11px;border-left:1px solid #d9cfc0;padding-left:16px}
+/* Local headers become secondary navigation or page identity beneath shared site navigation. */
+body>.head,body>.header{background:transparent!important}
+.usa-global+header.head,.usa-global+header.header{padding-top:14px;padding-bottom:14px}
+.usa-global+nav.usa251-crossnav,.usa-global+nav.cross{display:none!important}
+.usa-v14-footer{margin-top:0;padding:30px 22px;background:#1e324b;color:#fffaf0;font:13px/1.7 Arial,Helvetica,sans-serif}
+.usa-v14-footer-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.usa-v14-footer a{color:#fffaf0;margin-right:15px}.usa-v14-footer a:hover{text-decoration-thickness:2px}
+@media(max-width:640px){.usa-global-inner{gap:8px;padding:11px 14px}.usa-global-links{gap:3px 12px}.usa-global-links a{font-size:11px}.usa-global .usa-global-more{border:0;padding-left:0}.usa-global-brand{font-size:20px}}
