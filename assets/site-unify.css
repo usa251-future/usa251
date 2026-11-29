@@ -20,3 +20,34 @@ body>.head,body>.header{background:transparent!important}
 .usa-v14-footer-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .usa-v14-footer a{color:#fffaf0;margin-right:15px}.usa-v14-footer a:hover{text-decoration-thickness:2px}
 @media(max-width:640px){.usa-global-inner{gap:8px;padding:11px 14px}.usa-global-links{gap:3px 12px}.usa-global-links a{font-size:11px}.usa-global .usa-global-more{border:0;padding-left:0}.usa-global-brand{font-size:20px}}
+
+/* V15: one navigation; Fair booth continuity */
+.usa-global{position:relative;z-index:20}
+.usa-global-links{row-gap:4px}
+.usa-global + .usa251-crossnav,.usa-global + .cross{display:none!important}
+.fair-booth-banner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:#efe3d0;border-left:5px solid #9a4540;padding:12px 18px;margin:18px 0 25px;font:700 12px/1.6 Arial,sans-serif;letter-spacing:.4px;color:#273d57}
+.fair-booth-banner a{color:#9a4540;text-decoration:none}
+.fair-booth-banner a:hover{text-decoration:underline}
+.fair-booth-banner .fair-booth-pill{background:#273d57;color:#fff;padding:5px 10px;border-radius:2px;text-transform:uppercase;font-size:10px;letter-spacing:1.2px}
+.fair-booth-banner .sep{color:#9a4540}
+.fair-booth-others{margin:45px 0 10px;border-top:3px solid #9a4540;padding-top:20px}
+.fair-booth-others h2{font:normal clamp(26px,3.3vw,36px) Georgia,serif;color:#273d57;margin:0 0 8px}
+.fair-booth-others p{margin:0 0 18px}
+.fair-booth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.fair-booth-grid a{display:flex;flex-direction:column;gap:9px;background:#fffbf3;padding:21px;border:1px solid #d9cfc0;border-top:5px solid #c8ac7d;text-decoration:none;color:#273d57}
+.fair-booth-grid a strong{font:normal 23px Georgia,serif}
+.fair-booth-grid a small{font:700 11px Arial,sans-serif;color:#9a4540;text-transform:uppercase;letter-spacing:1px}
+.fair-booth-grid a span{font-size:14px;color:#4e565c}
+.fair-booth-grid a:hover,.fair-booth-grid a:focus-visible{border-top-color:#9a4540;background:#fff;transform:translateY(-2px)}
+.fair-booth-grid a:focus-visible{outline:3px solid #9a4540;outline-offset:2px}
+.featured-collection{scroll-margin-top:24px}
+.featured-collection .featured-grid a{position:relative;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.featured-collection .featured-grid a:hover{transform:translateY(-3px);box-shadow:0 8px 16px #273d5719}
+.featured-collection .featured-grid a:before{content:'FAIR BOOTH';display:block;font:800 10px Arial,sans-serif;letter-spacing:2px;color:#9a4540;margin-bottom:8px}
+.usa-fair-home-feature{margin-top:26px;border-top:2px dashed #c8ac7d;padding-top:26px;scroll-margin-top:32px}
+.usa-fair-home-feature .eyebrow{letter-spacing:1.5px}
+.usa-fair-home-feature h3{font:normal clamp(28px,3.8vw,42px) Georgia,serif;color:#273d57;margin:12px 0}
+.usa-fair-home-feature p{max-width:760px}
+.usa-fair-home-feature .v13-links a{background:#fffbf3;border-top:4px solid #c8ac7d}
+.usa-fair-home-feature .v13-links a:hover{border-top-color:#9a4540}
+@media(max-width:640px){.fair-booth-grid{grid-template-columns:1fr}.fair-booth-banner{align-items:flex-start;gap:7px}}
