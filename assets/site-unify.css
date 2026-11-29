@@ -51,3 +51,17 @@ body>.head,body>.header{background:transparent!important}
 .usa-fair-home-feature .v13-links a{background:#fffbf3;border-top:4px solid #c8ac7d}
 .usa-fair-home-feature .v13-links a:hover{border-top-color:#9a4540}
 @media(max-width:640px){.fair-booth-grid{grid-template-columns:1fr}.fair-booth-banner{align-items:flex-start;gap:7px}}
+
+/* V16: exhibit ending typography. Keep labels restrained; restore natural spacing in story cards and footer. */
+.fair-booth-others, .fair-booth-others h2, .fair-booth-others p,
+.fair-booth-grid a, .fair-booth-grid a strong, .fair-booth-grid a span,
+.usa-v14-footer, .usa-v14-footer-inner, .usa-v14-footer-inner span,
+.usa-v14-footer-inner a { letter-spacing: normal !important; word-spacing: normal !important; text-align: left; text-transform: none; }
+.fair-booth-grid a { min-width: 0; box-sizing: border-box; line-height: 1.45; }
+.fair-booth-grid a strong { display:block; font: 500 clamp(19px,2.2vw,23px)/1.26 Georgia,serif; overflow-wrap:break-word; }
+.fair-booth-grid a span { display:block; font: 400 14px/1.5 Arial,sans-serif; }
+.fair-booth-grid a small { display:block; line-height:1.5; letter-spacing:.45px !important; overflow-wrap:anywhere; }
+.usa-v14-footer-inner { line-height:1.65; }
+.usa-v14-footer-inner > span:last-child { display:flex; flex-wrap:wrap; gap:7px 16px; }
+.usa-v14-footer-inner > span:last-child a { margin-right:0; }
+@media(max-width:640px){ .fair-booth-grid{grid-template-columns:minmax(0,1fr)} .usa-v14-footer-inner{display:block} .usa-v14-footer-inner>span{display:block;margin-bottom:10px} }
